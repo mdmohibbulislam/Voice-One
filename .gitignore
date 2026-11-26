@@ -7,3 +7,7 @@ __pycache__/
 
 # PyCharm
 .idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
