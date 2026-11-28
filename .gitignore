@@ -1,9 +1,30 @@
-# Python virtual environment
-venv/
+# Virtual environment
+/venv/
+
+# Downloaded AI models (about 1.9 GB, far above GitHub's 100 MB file limit)
+/models/
+
+# Voice recordings and generated audio (private data)
+/scripts/samples/
+/scripts/output/
+/media/
+
+# Local database
+db.sqlite3
 
 # Python cache
 __pycache__/
-*.py[cod]
+*.pyc
 
-# PyCharm
+# Secrets and local settings
+.env
+
+# Django collected static files
+/staticfiles/
+
+# Editor and IDE settings
 .idea/
+.vscode/
+
+# Logs
+*.log
